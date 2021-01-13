@@ -1,1 +1,1 @@
-Forside
+[[Forside| ...]]
