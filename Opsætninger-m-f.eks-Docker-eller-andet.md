@@ -9,3 +9,5 @@
 * https://george-jen.gitbook.io/data-science-and-apache-spark
   * https://george-jen.gitbook.io/data-science-and-apache-spark/docker-compose-and-docker-compose.yml
 
+* https://hub.docker.com/r/3rdman/dotnet-spark
+
