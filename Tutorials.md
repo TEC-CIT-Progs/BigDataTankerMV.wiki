@@ -2,4 +2,9 @@
 * https://hadoop.apache.org/docs/current/hadoop-mapreduce-client/hadoop-mapreduce-client-core/MapReduceTutorial.html
 * https://samueleresca.net/getting-started-with-apache-spark-using-net-core/
 
+* https://opensource.com/life/14/8/intro-apache-hadoop-big-data
 * https://towardsdatascience.com/diy-apache-spark-docker-bb4f11c10d24
+
+* https://opensource.com/life/14/8/intro-apache-hadoop-big-data
+
+* https://www.tutorialspoint.com/hadoop/index.htm
