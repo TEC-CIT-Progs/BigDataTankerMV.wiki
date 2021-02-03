@@ -7,6 +7,8 @@
 
 
 ## Online kurser
+
+### Coursera
 * https://www.coursera.org/learn/big-data-essentials  
   Python-baseret
 
