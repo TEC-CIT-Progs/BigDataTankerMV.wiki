@@ -9,9 +9,9 @@
 ## Online kurser
 
 ### Udacity
-* intro-to-hadoop-and-mapreduce
-  https://www.udacity.com/course/intro-to-hadoop-and-mapreduce--ud617
-  Cloudera, python
+* intro-to-hadoop-and-mapreduce.  
+  https://www.udacity.com/course/intro-to-hadoop-and-mapreduce--ud617.  
+  Cloudera, python.  
 
 ### Coursera
 * https://www.coursera.org/learn/big-data-essentials  
